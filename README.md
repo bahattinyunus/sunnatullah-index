@@ -2,9 +2,6 @@
 
 # 🌌 Kâinat-Endeksi (The Sunnatullah Index)
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 > *"Göklerin ve yerin yaratılışında, gece ile gündüzün birbiri ardınca gelip gidişinde aklıselim sahipleri için gerçekten açık ibretler vardır." (Âl-i İmrân, 190)*
 
 Bu depo, sıradan bir biyografi arşivi değildir. Bu depo, Yaradan'ın yeryüzüne halife kıldığı insanın (Homo Sapiens), Kâinat Kitabı'ndaki ayetleri (fiziksel, biyolojik ve toplumsal yasaları) okuyuşunun kayıt defteridir. 
